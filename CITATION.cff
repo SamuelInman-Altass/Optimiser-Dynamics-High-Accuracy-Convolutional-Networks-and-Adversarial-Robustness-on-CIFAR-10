@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you refer to this work, please cite it as below."
+title: "Optimiser Dynamics, High-Accuracy Convolutional Networks, and Adversarial Robustness on CIFAR-10: A Systematic Empirical Study"
+type: software
+authors:
+  - family-names: "Inman-Altass"
+    given-names: "Samuel"
+    orcid: "https://orcid.org/0009-0001-2746-1363"
+repository-code: "https://github.com/SamuelInman-Altass/Optimiser-Dynamics-High-Accuracy-Convolutional-Networks-and-Adversarial-Robustness-on-CIFAR-10"
+preferred-citation:
+  type: report
+  title: "Optimiser Dynamics, High-Accuracy Convolutional Networks, and Adversarial Robustness on CIFAR-10: A Systematic Empirical Study"
+  authors:
+    - family-names: "Inman-Altass"
+      given-names: "Samuel"
+      orcid: "https://orcid.org/0009-0001-2746-1363"
+  year: 2026
+  notes: "Research project"
+  url: "https://drive.google.com/file/d/1ogGn8cNhQEj5-UIcvSsZ_8XooYRXpU-R/view"
